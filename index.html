@@ -910,6 +910,19 @@
     .tool-card:hover{transform:none}
   }
   @media (prefers-reduced-motion:reduce){.tool-card{transition:none}.tool-card:hover{transform:none}}
+
+  /* ---------- Tool detail pages (one page per tool) ---------- */
+  .tool-card h3 a:hover{color:#0a8a44}
+  .tool-hero h1{text-transform:none}
+  .tool-detail-section{padding:56px 0 110px;background:#fff}
+  .tool-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:26px 0 6px}
+  .tool-actions .tool-note{color:var(--grey);font-size:14px}
+  .post-body a.btn{color:#0b1220;text-decoration:none}
+  .post-body ul.tool-contents{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:12px}
+  .tool-contents li{border:1.5px solid #d5dde8;border-radius:12px;padding:16px 20px;margin:0;background:var(--pale)}
+  .tool-contents .file{font-weight:800;color:var(--ink);font-size:15.5px;word-break:break-all}
+  .tool-contents p{margin:4px 0 0;color:var(--grey);font-size:15px;line-height:1.7}
+  @media (max-width:640px){.tool-detail-section{padding:40px 0 80px}}
 </style>
 </head>
 <body>
@@ -6415,28 +6428,176 @@ from other than investment made in foreign country</span></a></span></h2> <table
       <div class="tools-grid" id="toolGrid">
         <article class="tool-card">
           <div class="tool-top"><span class="tool-ico" aria-hidden="true">VBA</span><span class="tool-cat">Excel &amp; Add-ins</span></div>
-          <h3>VBA Add-ins Pack (Excel)</h3>
+          <h3><a href="#tool/vba-addins-pack" data-tool="vba-addins-pack">VBA Add-ins Pack (Excel)</a></h3>
           <p>My downloadable Excel VBA add-ins bundle for finance work — financial modelling macros and a BS/AD (Sky Date) converter for Nepali dates.</p>
           <div class="tool-source">By CA. Bipin Sharma · ZIP download</div>
-          <a class="btn tool-btn" href="assets/clone/VBA-Addins.zip.b64" data-download-name="VBA-Addins.zip" data-download-type="application/zip" download>Download ZIP<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+          <a class="btn tool-btn" href="#tool/vba-addins-pack" data-tool="vba-addins-pack">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
         </article>
         <article class="tool-card">
           <div class="tool-top"><span class="tool-ico" aria-hidden="true">ने</span><span class="tool-cat">Nepali Typing</span></div>
-          <h3>English to Preeti / Nepali Unicode</h3>
+          <h3><a href="#tool/english-to-preeti" data-tool="english-to-preeti">English to Preeti / Nepali Unicode</a></h3>
           <p>Type in English/Roman and convert instantly to Preeti font or Nepali Unicode — useful for Nepali documents, letters and filings.</p>
           <div class="tool-source">By CA. Bipin Sharma · Free tool</div>
-          <a class="btn tool-btn" href="#" data-post="englishroman-to-nepali-unicodepreeti">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+          <a class="btn tool-btn" href="#tool/english-to-preeti" data-tool="english-to-preeti">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
         </article>
         <article class="tool-card">
           <div class="tool-top"><span class="tool-ico" aria-hidden="true">PAN</span><span class="tool-cat">Excel &amp; Add-ins</span></div>
-          <h3>=GetPanInfo() Excel Add-in</h3>
+          <h3><a href="#tool/getpaninfo" data-tool="getpaninfo">=GetPanInfo() Excel Add-in</a></h3>
           <p>Fetch IRD-registered business details straight into Excel from a PAN/VAT number and auto-fill organisation details for tax reporting.</p>
-          <div class="tool-source">By CA. Bipin Sharma · Guide</div>
-          <a class="btn tool-btn" href="#" data-post="getpaninfo-addin-updated">Read Guide<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+          <div class="tool-source">By CA. Bipin Sharma · Guide &amp; download</div>
+          <a class="btn tool-btn" href="#tool/getpaninfo" data-tool="getpaninfo">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
         </article>
       </div>
     </div>
   </section>
+</main>
+
+<!-- ================= TOOL PAGES (one page per tool) ================= -->
+<main class="view" id="view-tool">
+      <article class="tool-page" id="tool-vba-addins-pack" hidden>
+        <section class="page-hero tool-hero">
+          <div class="container">
+            <div class="banner">
+              <h1>VBA Add-ins Pack (Excel)</h1>
+              <div class="breadcrumb">
+                <a href="#" data-view="home"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9a1 1 0 0 1-1 1h-4v-6h-2v6H7a1 1 0 0 1-1-1v-9H3z"/></svg>Home</a>
+                <span class="sep"></span>
+                <a href="#tools" data-view="tools">Tools</a>
+                <span class="sep"></span>
+                <span>VBA ADD-INS PACK</span>
+              </div>
+              <p class="banner-sub">My downloadable Excel VBA add-ins bundle for finance and accounting work — modelling macros, BS/AD date conversion, lookup, translation and IRD tools in one ZIP.</p>
+            </div>
+          </div>
+        </section>
+        <section class="tool-detail-section">
+          <div class="container post-container">
+            <a class="back-link" href="#tools" data-view="tools">← All Tools</a>
+            <div class="chips post-chips"><span class="chip">Excel</span><span class="chip">Excel Add-ins</span><span class="chip">VBA</span><span class="chip">Productivity</span></div>
+            <div class="post-body">
+              <p>A downloadable bundle of the Excel VBA add-ins I use in my own <b>audit, tax and accounting work</b> — financial modelling macros, a BS/AD (Sky Date) converter for Nepali dates, multi-criteria lookup, translation and more, all in one ZIP.</p>
+              <div class="tool-actions">
+                <a class="btn" href="assets/clone/VBA-Addins.zip.b64" data-download-name="VBA-Addins.zip" data-download-type="application/zip" download>Download ZIP<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+                <span class="tool-note">ZIP · 8 Excel add-ins (.xlam) · Free</span>
+              </div>
+              <h2>What&rsquo;s inside the pack</h2>
+              <ul class="tool-contents">
+                <li><span class="file">WST.xlam</span><p><b>WST Macro Tools</b> — financial modelling macros by Wall Street Training: dynamic formatting, navigation shortcuts and one-click model cleanup.</p></li>
+                <li><span class="file">SKYDateConverter.xlam</span><p><b>Sky Date Converter</b> — convert Bikram Sambat (BS) dates to AD and back, handy for government, tax and school records in Nepal.</p></li>
+                <li><span class="file">googletranslator.xlam</span><p><b>Google Translator for Excel</b> — translate cells instantly with automatic language detection across 100+ languages.</p></li>
+                <li><span class="file">KutoolsforExcel.xlam</span><p><b>Kutools for Excel</b> — 300+ extra features: advanced filtering, batch operations, merging sheets and cells, and powerful formula tools.</p></li>
+                <li><span class="file">MLOOKUP.xlam</span><p><b>MLOOKUP</b> — multi-criteria lookup: match on several conditions at once and return flexible result arrays, beyond plain VLOOKUP.</p></li>
+                <li><span class="file">IRD Details.xlam</span><p><b>IRD Details Grabber</b> — fetch IRD-registered business information from a PAN/VAT number and auto-fill organisation details. See also the <a href="#tool/getpaninfo" data-tool="getpaninfo">=GetPanInfo() tool page</a>.</p></li>
+                <li><span class="file">LegacyUnicodeTool.xlam</span><p><b>Legacy Unicode Tool</b> — Nepali legacy-font / Unicode conversion helper for working with Nepali text inside Excel.</p></li>
+                <li><span class="file">Sajan.Nepali.Functions.V7.8.xlam</span><p><b>Sajan Nepali Functions</b> — a library of Nepali Excel functions for BS dates and Nepali-language work.</p></li>
+              </ul>
+              <h2>How to install</h2>
+              <ol>
+                <li>Download the ZIP above and unzip it to a folder you will keep (for example, your Documents folder).</li>
+                <li>In Excel, go to <b>File → Options → Add-ins</b>.</li>
+                <li>At the bottom, keep <b>Manage: Excel Add-ins</b> selected and click <b>Go…</b></li>
+                <li>Click <b>Browse…</b>, select an <code>.xlam</code> file from the unzipped folder, and make sure its checkbox is ticked. Repeat for each add-in you want.</li>
+                <li>Click <b>OK</b>. The add-in&rsquo;s functions and ribbon tools are now available in Excel.</li>
+              </ol>
+              <p>If Windows blocks a downloaded file, right-click it, open <b>Properties</b>, tick <b>Unblock</b> and click OK, then install again. Excel may also ask you to enable macros the first time an add-in loads.</p>
+            </div>
+            <div class="post-foot">
+              <a class="btn" href="#tools" data-view="tools">More Tools<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+            </div>
+          </div>
+        </section>
+      </article>
+      <article class="tool-page" id="tool-english-to-preeti" hidden>
+        <section class="page-hero tool-hero">
+          <div class="container">
+            <div class="banner">
+              <h1>English to Preeti / Nepali Unicode</h1>
+              <div class="breadcrumb">
+                <a href="#" data-view="home"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9a1 1 0 0 1-1 1h-4v-6h-2v6H7a1 1 0 0 1-1-1v-9H3z"/></svg>Home</a>
+                <span class="sep"></span>
+                <a href="#tools" data-view="tools">Tools</a>
+                <span class="sep"></span>
+                <span>ENGLISH TO PREETI</span>
+              </div>
+              <p class="banner-sub">Type in English/Roman and convert instantly to Preeti font or Nepali Unicode — a free online typing tool for Nepali documents, letters and filings.</p>
+            </div>
+          </div>
+        </section>
+        <section class="tool-detail-section">
+          <div class="container post-container">
+            <a class="back-link" href="#tools" data-view="tools">← All Tools</a>
+            <div class="chips post-chips"><span class="chip">Nepali Unicode</span><span class="chip">Preeti</span><span class="chip">Typing Tools</span></div>
+            <div class="post-body">
+              <p>Type in English/Roman and convert it instantly to <b>Nepali Unicode</b> or <b>Preeti</b> font using the free converter below — useful for Nepali documents, letters, notices and filings where Preeti or Unicode text is required.</p>
+              <iframe src="https://eng-nep.lovable.app" class="post-embed" loading="lazy" title="English to Preeti / Nepali Unicode converter"></iframe>
+              <h2>How to use</h2>
+              <ol>
+                <li>Type or paste your text in English/Roman in the converter above.</li>
+                <li>Choose <b>Nepali Unicode</b> or <b>Preeti</b> as the output.</li>
+                <li>Copy the converted text and paste it into your document. For Preeti output, set the font of the pasted text to Preeti in your document so it displays correctly.</li>
+              </ol>
+              <p>Unicode output works everywhere on the web and in modern documents; Preeti output is for older Nepali documents and offices that still use the Preeti font.</p>
+            </div>
+            <div class="post-foot">
+              <a class="btn" href="#tools" data-view="tools">More Tools<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+            </div>
+          </div>
+        </section>
+      </article>
+      <article class="tool-page" id="tool-getpaninfo" hidden>
+        <section class="page-hero tool-hero">
+          <div class="container">
+            <div class="banner">
+              <h1>=GetPanInfo() Excel Add-in</h1>
+              <div class="breadcrumb">
+                <a href="#" data-view="home"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9a1 1 0 0 1-1 1h-4v-6h-2v6H7a1 1 0 0 1-1-1v-9H3z"/></svg>Home</a>
+                <span class="sep"></span>
+                <a href="#tools" data-view="tools">Tools</a>
+                <span class="sep"></span>
+                <span>GETPANINFO</span>
+              </div>
+              <p class="banner-sub">Fetch IRD-registered business details straight into Excel from a PAN/VAT number with =GetPanInfo() and =GetPanName().</p>
+            </div>
+          </div>
+        </section>
+        <section class="tool-detail-section">
+          <div class="container post-container">
+            <a class="back-link" href="#tools" data-view="tools">← All Tools</a>
+            <div class="chips post-chips"><span class="chip">Excel</span><span class="chip">Excel Add-ins</span><span class="chip">PAN Nepal</span></div>
+            <div class="post-body">
+              <img class="post-hero-img" src="assets/clone/blog-12.svg" alt="=GetPanInfo() Excel Add-in">
+              <p>This local Excel add-in is extremely helpful for professionals in <b>Nepal</b>, especially those who deal with <b>PAN/VAT</b> numbers. Features include:</p>
+              <ul>
+                <li>Fetching IRD-registered business info</li>
+                <li>Auto-filling organisation details</li>
+                <li>Easy integration with tax reporting systems</li>
+              </ul>
+              <div class="tool-actions">
+                <a class="btn" href="https://drive.google.com/file/d/1m6NP0HvPn_tBPlNFUDTmFowp4w1VXM0L/view?usp=drive_link" target="_blank" rel="noopener">Download Add-in<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+                <span class="tool-note">Free · Excel add-in (.xlam)</span>
+              </div>
+              <h2>How to install</h2>
+              <ol>
+                <li>Download the add-in using the button above and unzip it if it arrives as a ZIP.</li>
+                <li>In Excel, go to <b>File → Options → Add-ins</b>.</li>
+                <li>At the bottom, keep <b>Manage: Excel Add-ins</b> selected and click <b>Go…</b></li>
+                <li>Click <b>Browse…</b>, select the downloaded <code>.xlam</code> file, make sure its checkbox is ticked, and click <b>OK</b>.</li>
+                <li>The <code>=GetPanInfo()</code> and <code>=GetPanName()</code> functions are now available in any workbook. An internet connection is needed so Excel can fetch the IRD-registered details.</li>
+              </ol>
+              <p>If Windows blocks the downloaded file, right-click it, open <b>Properties</b>, tick <b>Unblock</b> and click OK, then install again.</p>
+              <h2>How to use</h2>
+              <p>Just type the formula in any cell, replacing <code>pan</code> with the PAN/VAT number, to get the details directly in Excel:</p>
+              <pre><code>=GetPanInfo("pan")</code></pre>
+              <p>To get the registered name only, in English:</p>
+              <pre><code>=GetPanName("pan")</code></pre>
+              <p>The IRD Details add-in is also included in my <a href="#tool/vba-addins-pack" data-tool="vba-addins-pack">VBA Add-ins Pack</a>, together with seven other Excel add-ins.</p>
+            </div>
+            <div class="post-foot">
+              <a class="btn" href="#tools" data-view="tools">More Tools<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+            </div>
+          </div>
+        </section>
+      </article>
 </main>
 
 <!-- ================= PRIVACY POLICY ================= -->
@@ -6783,6 +6944,7 @@ from other than investment made in foreign country</span></a></span></h2> <table
     post: document.getElementById("view-post"),
     contact: document.getElementById("view-contact"),
     tools: document.getElementById("view-tools"),
+    tool: document.getElementById("view-tool"),
     privacy: document.getElementById("view-privacy")
   };
   var currentView = "home";
@@ -6793,6 +6955,20 @@ from other than investment made in foreign country</span></a></span></h2> <table
     tools: {
       title: "Tools — VBA Add-ins Pack, English to Preeti & GetPanInfo | CA. Bipin Sharma",
       desc: "Three free tools by CA. Bipin Sharma: the VBA Add-ins Pack for Excel, an English to Preeti / Nepali Unicode converter, and the =GetPanInfo() Excel add-in for IRD PAN details."
+    }
+  };
+  var TOOL_META = {
+    "vba-addins-pack": {
+      title: "VBA Add-ins Pack (Excel) — Download | CA. Bipin Sharma",
+      desc: "Download the VBA Add-ins Pack by CA. Bipin Sharma: 8 Excel add-ins including WST Macro Tools, Sky Date Converter (BS/AD), Kutools, MLOOKUP, Google Translator and IRD Details."
+    },
+    "english-to-preeti": {
+      title: "English to Preeti / Nepali Unicode Converter | CA. Bipin Sharma",
+      desc: "Free English/Roman to Nepali converter by CA. Bipin Sharma: type in Roman and convert instantly to Nepali Unicode or Preeti font for documents, letters and filings."
+    },
+    "getpaninfo": {
+      title: "=GetPanInfo() Excel Add-in — IRD PAN Details in Excel | CA. Bipin Sharma",
+      desc: "The =GetPanInfo() Excel add-in by CA. Bipin Sharma fetches IRD-registered business details into Excel from a PAN/VAT number. Install guide and free download."
     }
   };
   /* Scroll a TOC target into view, clear of the fixed header */
@@ -6812,20 +6988,21 @@ from other than investment made in foreign country</span></a></span></h2> <table
   function showView(name, hash){
     if (!views[name]) name = "home";
     currentView = name;
-    if (name !== "post"){
+    if (name !== "post" && name !== "tool"){
       document.title = (VIEW_META[name] && VIEW_META[name].title) || DEFAULT_TITLE;
       if (metaDesc) metaDesc.setAttribute("content", (VIEW_META[name] && VIEW_META[name].desc) || DEFAULT_DESC);
     }
     document.body.className = "view-" + name;
     Object.keys(views).forEach(function(k){ views[k].classList.toggle("active", k === name); });
-    var navName = (name === "post") ? "blogs" : name;
+    var navName = (name === "post") ? "blogs" : (name === "tool") ? "tools" : name;
     nav.querySelectorAll("a[data-view]").forEach(function(a){
       a.classList.toggle("active", a.getAttribute("data-view") === navName);
     });
     nav.classList.remove("open");
     burger.classList.remove("open");
     burger.setAttribute("aria-expanded","false");
-    window.scrollTo(0,0);
+    /* Instant jump to the top of the new page — no smooth scroll through the old one */
+    window.scrollTo({top: 0, left: 0, behavior: "instant"});
     onScroll();
     initReveals();
     if (hash !== false){
@@ -6846,9 +7023,26 @@ from other than investment made in foreign country</span></a></span></h2> <table
     }
     document.title = art.querySelector("h1").textContent + " | CA. Bipin Sharma";
   }
+  function openTool(slug, push){
+    var page = document.getElementById("tool-" + slug);
+    if (!page){ showView("tools"); return; }
+    document.querySelectorAll(".tool-page").forEach(function(a){ a.hidden = (a !== page); });
+    showView("tool", false);
+    var h = "#tool/" + slug;
+    if (location.hash !== h){
+      if (push === false) history.replaceState(null, "", h);
+      else history.pushState(null, "", h);
+    }
+    var meta = TOOL_META[slug];
+    if (meta){
+      document.title = meta.title;
+      if (metaDesc) metaDesc.setAttribute("content", meta.desc);
+    }
+  }
   function routeFromHash(){
     var h = location.hash.replace(/^#/, "");
     if (h.indexOf("post/") === 0){ openPost(h.slice(5), false); return; }
+    if (h.indexOf("tool/") === 0){ openTool(h.slice(5), false); return; }
     if (views[h]){ showView(h, false); return; }
     /* Deep link straight to a heading inside a post (e.g. a TOC id) */
     var target = h ? document.getElementById(h) : null;
@@ -6864,6 +7058,12 @@ from other than investment made in foreign country</span></a></span></h2> <table
 
   /* Delegated clicks: internal views, blog posts, in-post anchors */
   document.addEventListener("click", function(e){
+    var toolLink = e.target.closest ? e.target.closest("[data-tool]") : null;
+    if (toolLink){
+      e.preventDefault();
+      openTool(toolLink.getAttribute("data-tool"));
+      return;
+    }
     var postLink = e.target.closest ? e.target.closest("[data-post]") : null;
     if (postLink){
       e.preventDefault();
