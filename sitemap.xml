@@ -17,7 +17,7 @@
   </url>
   <url>
     <loc>https://bipin-sharma.com.np/#privacy</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -99,5 +99,15 @@
     <loc>https://bipin-sharma.com.np/#post/minimun-audit-fee-guidelines-ican</loc>
     <lastmod>2026-12-13</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bipin-sharma.com.np/#about</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bipin-sharma.com.np/#disclaimer</loc>
+    <lastmod>2026-12-14</lastmod>
+    <priority>0.4</priority>
   </url>
 </urlset>
