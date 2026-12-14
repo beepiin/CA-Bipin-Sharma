@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="assets/clone/favicon.svg" />
 <title>CA. Bipin Sharma | Chartered Accountant in Nepal – Audit, Tax &amp; NFRS</title>
 <meta name="description" content="CA. Bipin Sharma is a Chartered Accountant in Nepal helping businesses with audit &amp; assurance, tax, NFRS implementation and advisory. Read expert blogs on Nepal taxation, ICAN, NFRS and budget updates." />
-<meta name="keywords" content="Bipin Sharma, CA Bipin Sharma, Chartered Accountant Nepal, audit Nepal, tax consultant Nepal, NFRS, ICAN, Nepal taxation, VAT Nepal, income tax Nepal, beepiinofficial" />
+<meta name="keywords" content="Bipin Sharma, CA Bipin Sharma, Chartered Accountant Nepal, audit Nepal, tax consultant Nepal, NFRS, ICAN, Nepal taxation, VAT Nepal, income tax Nepal, accounting tools Nepal, finance tools for students, IRD PAN search, EMI calculator Nepal, VAT calculator Nepal, income tax calculator Nepal, Excel add-ins Nepal, beepiinofficial" />
 <meta name="author" content="CA. Bipin Sharma" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <meta name="googlebot" content="index, follow" />
@@ -307,6 +307,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebPage",
+ "@id": "https://bipin-sharma.com.np/#tools",
+ "url": "https://bipin-sharma.com.np/#tools",
+ "name": "Tools for Finance & Accounting Students in Nepal",
+ "description": "Free tools for finance and accounting students in Nepal: IRD PAN search, taxpayer portal, OCR company search, Excel add-ins, EMI, VAT, income tax and depreciation calculators, NRB exchange rates, NEPSE, MeroShare and ICAN resources.",
+ "inLanguage": "en",
+ "isPartOf": {"@id": "https://bipin-sharma.com.np/#website"},
+ "about": ["Accounting tools Nepal","IRD PAN search","EMI calculator","VAT calculator Nepal","Income tax calculator Nepal","Excel add-ins","ICAN","NEPSE","MeroShare"]
+}
+</script>
 <style>
   :root{
     --mint:#2fe673;
@@ -870,6 +883,80 @@
     }
   }
   @media (prefers-reduced-motion:reduce){.back-to-top{transition:none;transform:none}}
+
+  /* ---------- Tools page ---------- */
+  .page-hero .banner-sub{color:#d7e6f5;font-size:15.5px;line-height:1.7;max-width:760px;margin-top:14px}
+  .tools-section{padding:64px 0 110px;background:#fff}
+  .tools-intro{color:var(--grey);font-size:16px;line-height:1.8;max-width:820px;margin-bottom:30px}
+  .tools-intro strong{color:var(--ink)}
+  .tools-search{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:18px}
+  .tools-search input{flex:1 1 260px;font-family:inherit;font-size:16px;color:var(--ink);border:1.5px solid #cfd6e0;border-radius:999px;padding:13px 22px;outline:none}
+  .tools-search input:focus{border-color:var(--mint)}
+  .tools-filters{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:14px}
+  .tools-filter{font-family:inherit;font-size:13.5px;font-weight:700;color:var(--navy);background:#fff;border:1.5px solid #cfd6e0;border-radius:999px;padding:8px 16px;transition:background .25s,color .25s,border-color .25s}
+  .tools-filter:hover{border-color:var(--mint)}
+  .tools-filter.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .tools-filter:focus-visible,.tools-search input:focus-visible,.calc-field input:focus-visible,.calc-field select:focus-visible{outline:3px solid rgba(47,230,115,.55);outline-offset:2px}
+  .tools-count{color:var(--grey);font-size:14.5px;margin-bottom:28px}
+  .tools-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .tool-card{background:var(--pale);border:1.5px solid #22304a;border-radius:14px;padding:26px 24px 28px;display:flex;flex-direction:column;transition:border-color .3s,transform .3s}
+  .tool-card:hover{border-color:var(--mint-bright);transform:translateY(-4px)}
+  .tool-card[hidden]{display:none}
+  .tool-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+  .tool-ico{width:52px;height:52px;border-radius:14px;background:var(--navy);color:var(--mint-bright);display:inline-flex;align-items:center;justify-content:center;font-size:16px;font-weight:800;letter-spacing:.5px;flex-shrink:0}
+  .tool-cat{background:#fff;border:1px solid #cfe3d8;color:#0a6b38;font-size:11.5px;font-weight:700;letter-spacing:.4px;text-transform:uppercase;padding:5px 11px;border-radius:999px;text-align:right}
+  .tool-card h3{font-size:19px;font-weight:800;line-height:1.35;margin-bottom:10px;color:var(--ink)}
+  .tool-card p{color:var(--grey);font-size:14.5px;line-height:1.7;margin-bottom:14px;flex:1}
+  .tool-source{color:#0a8a44;font-size:12.5px;font-weight:700;letter-spacing:.3px;margin-bottom:18px}
+  .tool-btn{align-self:flex-start;font-size:14.5px;padding:7px 8px 7px 20px}
+  .tool-btn .ico{width:30px;height:30px}
+  .tool-btn .ico svg{width:15px;height:15px}
+  .tools-empty{color:var(--grey);font-size:16px;text-align:center;padding:44px 0}
+  .tools-note{color:var(--grey);font-size:13.5px;line-height:1.7;margin-top:34px;max-width:860px}
+  /* Calculators */
+  .calc-head{margin:84px 0 8px}
+  .calc-head h2{font-size:32px;font-weight:800;color:var(--navy);margin-bottom:12px}
+  .calc-head p{color:var(--grey);font-size:15.5px;line-height:1.8;max-width:820px}
+  .calc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:34px;align-items:start}
+  .calc{min-width:0;background:var(--pale);border:1.5px solid #22304a;border-radius:14px;padding:28px 26px 30px;scroll-margin-top:96px}
+  .calc h3{font-size:21px;font-weight:800;color:var(--ink);margin-bottom:8px}
+  .calc .calc-sub{color:var(--grey);font-size:14px;line-height:1.7;margin-bottom:20px}
+  .calc-fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .calc-field{display:flex;flex-direction:column;gap:7px;min-width:0}
+  .calc-field.wide{grid-column:1/-1}
+  .calc-field label{font-size:13px;font-weight:700;color:var(--navy)}
+  .calc-field input,.calc-field select{min-width:0;font-family:inherit;font-size:16px;color:var(--ink);background:#fff;border:1.5px solid #cfd6e0;border-radius:10px;padding:11px 14px;outline:none;width:100%}
+  .calc-field input:focus,.calc-field select:focus{border-color:var(--mint)}
+  .calc-result{background:var(--navy);border-radius:12px;padding:20px 22px;margin-top:20px;color:#fff}
+  .calc-result .calc-main-label{font-size:12.5px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#b9cbe4}
+  .calc-result .calc-main{font-size:30px;font-weight:800;color:var(--mint-bright);line-height:1.25;margin:4px 0 12px;word-break:break-word}
+  .calc-rows{display:flex;flex-direction:column;gap:7px;font-size:14.5px}
+  .calc-rows div{display:flex;justify-content:space-between;gap:16px}
+  .calc-rows span{color:#d7e6f5}
+  .calc-rows strong{color:#fff;text-align:right}
+  .calc-table-wrap{margin-top:16px;overflow-x:auto;max-width:100%;min-width:0}
+  .calc-table{width:100%;border-collapse:collapse;font-size:13.5px;background:#fff;border-radius:10px;overflow:hidden}
+  .calc-table th{background:var(--navy);color:#fff;text-align:right;padding:9px 12px;font-weight:700;white-space:nowrap}
+  .calc-table th:first-child{text-align:left}
+  .calc-table td{padding:8px 12px;text-align:right;color:var(--ink);border-top:1px solid #e3ebf2;white-space:nowrap}
+  .calc-table td:first-child{text-align:left;white-space:normal}
+  .calc-table th:first-child{white-space:normal}
+  .calc-note{color:var(--grey);font-size:12.5px;line-height:1.65;margin-top:14px}
+  @media (max-width:991px){
+    .tools-grid{grid-template-columns:repeat(2,1fr)}
+    .calc-grid{grid-template-columns:1fr}
+  }
+  @media (max-width:640px){
+    .tools-section{padding:48px 0 80px}
+    .tools-grid{grid-template-columns:1fr;gap:20px}
+    .calc-head{margin-top:60px}
+    .calc-head h2{font-size:26px}
+    .calc{padding:24px 20px 26px}
+    .calc-fields{grid-template-columns:1fr}
+    .calc-result .calc-main{font-size:25px}
+    .tool-card:hover{transform:none}
+  }
+  @media (prefers-reduced-motion:reduce){.tool-card,.tools-filter{transition:none}.tool-card:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -886,6 +973,7 @@
     <nav class="main-nav" id="mainNav">
       <a href="#" data-view="home" class="active">Home</a>
       <a href="#" data-view="blogs">Blogs</a>
+      <a href="#" data-view="tools">Tools</a>
       <a href="#" data-view="contact">Contact</a>
       <a href="#" data-view="privacy">Privacy Policy</a>
     </nav>
@@ -6352,6 +6440,320 @@ from other than investment made in foreign country</span></a></span></h2> <table
   </section>
 </main>
 
+
+<!-- ================= TOOLS ================= -->
+<main class="view" id="view-tools">
+  <section class="page-hero">
+    <div class="container">
+      <div class="banner">
+        <h1>Tools</h1>
+        <div class="breadcrumb">
+          <a href="#" data-view="home"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9a1 1 0 0 1-1 1h-4v-6h-2v6H7a1 1 0 0 1-1-1v-9H3z"/></svg>Home</a>
+          <span class="sep"></span>
+          <span>TOOLS</span>
+        </div>
+        <p class="banner-sub">Free tools for finance &amp; accounting students in Nepal — official IRD, OCR, NRB, NEPSE and ICAN portals, my Excel add-ins, and simple EMI, VAT, income tax and depreciation calculators, all in one place.</p>
+      </div>
+    </div>
+  </section>
+  <section class="tools-section">
+    <div class="container">
+      <p class="tools-intro">Everything a <strong>finance or accounting student in Nepal</strong> reaches for daily: verify a PAN, file returns, search a company, check exchange rates and share prices, download Excel add-ins, or run a quick calculation. Search below or filter by category — official portals open on their own government/regulatory websites.</p>
+      <div class="tools-search">
+        <input id="toolSearch" type="search" placeholder="Search tools… (e.g. PAN, EMI, IPO, Excel)" aria-label="Search tools">
+      </div>
+      <div class="tools-filters" role="group" aria-label="Filter tools by category">
+        <button type="button" class="tools-filter active" data-filter="All Tools" aria-pressed="true">All Tools</button>
+        <button type="button" class="tools-filter" data-filter="Tax &amp; IRD" aria-pressed="false">Tax &amp; IRD</button>
+        <button type="button" class="tools-filter" data-filter="Excel &amp; Add-ins" aria-pressed="false">Excel &amp; Add-ins</button>
+        <button type="button" class="tools-filter" data-filter="Calculators" aria-pressed="false">Calculators</button>
+        <button type="button" class="tools-filter" data-filter="Company &amp; Compliance" aria-pressed="false">Company &amp; Compliance</button>
+        <button type="button" class="tools-filter" data-filter="Market &amp; Finance" aria-pressed="false">Market &amp; Finance</button>
+        <button type="button" class="tools-filter" data-filter="Study Resources" aria-pressed="false">Study Resources</button>
+      </div>
+      <p class="tools-count" id="toolCount">24 tools</p>
+      <div class="tools-grid" id="toolGrid">
+        <article class="tool-card" data-category="Tax &amp; IRD" data-search="ird pan search tax &amp; ird verify any 9-digit pan/vat number on the inland revenue department&#x27;s official search — registered name, address, office and status, free with no login. official · ird.gov.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">PAN</span><span class="tool-cat">Tax &amp; IRD</span></div>
+          <h3>IRD PAN Search</h3>
+          <p>Verify any 9-digit PAN/VAT number on the Inland Revenue Department&#x27;s official search — registered name, address, office and status, free with no login.</p>
+          <div class="tool-source">Official · ird.gov.np</div>
+          <a class="btn tool-btn" href="https://ird.gov.np/pan-search/" target="_blank" rel="noopener">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Tax &amp; IRD" data-search="ird taxpayer portal &amp; e-filing tax &amp; ird register a personal or business pan, file income tax and vat returns, check e-tds and view your tax history on ird&#x27;s taxpayer e-platform. official · taxpayerportalb.ird.gov.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">IRD</span><span class="tool-cat">Tax &amp; IRD</span></div>
+          <h3>IRD Taxpayer Portal &amp; E-Filing</h3>
+          <p>Register a personal or business PAN, file income tax and VAT returns, check e-TDS and view your tax history on IRD&#x27;s taxpayer e-platform.</p>
+          <div class="tool-source">Official · taxpayerportalb.ird.gov.np</div>
+          <a class="btn tool-btn" href="https://taxpayerportalb.ird.gov.np/" target="_blank" rel="noopener">Open Portal<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Tax &amp; IRD" data-search="ird tax clearance search tax &amp; ird verify a tax clearance certificate using the pan, fiscal year and certificate number printed on it — handy before payments and tenders. official · ird.gov.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">TCC</span><span class="tool-cat">Tax &amp; IRD</span></div>
+          <h3>IRD Tax Clearance Search</h3>
+          <p>Verify a tax clearance certificate using the PAN, fiscal year and certificate number printed on it — handy before payments and tenders.</p>
+          <div class="tool-source">Official · ird.gov.np</div>
+          <a class="btn tool-btn" href="https://ird.gov.np/tax-clearance/" target="_blank" rel="noopener">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Tax &amp; IRD" data-search="ird notices, acts &amp; forms tax &amp; ird the inland revenue department&#x27;s home for the income tax act, vat act, finance acts, circulars, notices and downloadable tax forms. official · ird.gov.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">ACT</span><span class="tool-cat">Tax &amp; IRD</span></div>
+          <h3>IRD Notices, Acts &amp; Forms</h3>
+          <p>The Inland Revenue Department&#x27;s home for the Income Tax Act, VAT Act, Finance Acts, circulars, notices and downloadable tax forms.</p>
+          <div class="tool-source">Official · ird.gov.np</div>
+          <a class="btn tool-btn" href="https://ird.gov.np/" target="_blank" rel="noopener">Open IRD<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Excel &amp; Add-ins" data-search="vba add-ins pack (excel) excel &amp; add-ins my downloadable excel vba add-ins bundle for finance work — financial modelling macros and a bs/ad (sky date) converter for nepali dates. by ca. bipin sharma · zip download">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">VBA</span><span class="tool-cat">Excel &amp; Add-ins</span></div>
+          <h3>VBA Add-ins Pack (Excel)</h3>
+          <p>My downloadable Excel VBA add-ins bundle for finance work — financial modelling macros and a BS/AD (Sky Date) converter for Nepali dates.</p>
+          <div class="tool-source">By CA. Bipin Sharma · ZIP download</div>
+          <a class="btn tool-btn" href="assets/clone/VBA-Addins.zip.b64" data-download-name="VBA-Addins.zip" data-download-type="application/zip" download>Download ZIP<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Excel &amp; Add-ins" data-search="=getpaninfo() excel add-in excel &amp; add-ins fetch ird-registered business details straight into excel from a pan/vat number and auto-fill organisation details for tax reporting. by ca. bipin sharma · guide">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">PAN</span><span class="tool-cat">Excel &amp; Add-ins</span></div>
+          <h3>=GetPanInfo() Excel Add-in</h3>
+          <p>Fetch IRD-registered business details straight into Excel from a PAN/VAT number and auto-fill organisation details for tax reporting.</p>
+          <div class="tool-source">By CA. Bipin Sharma · Guide</div>
+          <a class="btn tool-btn" href="#" data-post="getpaninfo-addin-updated">Read Guide<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Excel &amp; Add-ins" data-search="top excel add-ins for finance excel &amp; add-ins a curated round-up of excel add-ins that supercharge spreadsheets for accounting, audit and financial modelling work. by ca. bipin sharma · guide">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">XL</span><span class="tool-cat">Excel &amp; Add-ins</span></div>
+          <h3>Top Excel Add-ins for Finance</h3>
+          <p>A curated round-up of Excel add-ins that supercharge spreadsheets for accounting, audit and financial modelling work.</p>
+          <div class="tool-source">By CA. Bipin Sharma · Guide</div>
+          <a class="btn tool-btn" href="#" data-post="top-excel-add-ins-to-supercharge-your">Read Guide<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Calculators" data-search="emi / loan calculator calculators work out the monthly instalment (emi), total interest and total payable on any loan from the principal, interest rate and tenure. free calculator · on this page">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">EMI</span><span class="tool-cat">Calculators</span></div>
+          <h3>EMI / Loan Calculator</h3>
+          <p>Work out the monthly instalment (EMI), total interest and total payable on any loan from the principal, interest rate and tenure.</p>
+          <div class="tool-source">Free calculator · On this page</div>
+          <a class="btn tool-btn" href="#" data-scroll-to="calc-emi">Use Calculator<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Calculators" data-search="vat calculator (13%) calculators add 13% vat to a taxable amount or extract the vat already included in a vat-inclusive price — for invoices and purchase bills. free calculator · on this page">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">VAT</span><span class="tool-cat">Calculators</span></div>
+          <h3>VAT Calculator (13%)</h3>
+          <p>Add 13% VAT to a taxable amount or extract the VAT already included in a VAT-inclusive price — for invoices and purchase bills.</p>
+          <div class="tool-source">Free calculator · On this page</div>
+          <a class="btn tool-btn" href="#" data-scroll-to="calc-vat">Use Calculator<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Calculators" data-search="nepal income tax calculator calculators estimate annual income tax on taxable income using the fy 2083/84 unified slab rates, with a slab-by-slab breakdown. free calculator · on this page">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">TAX</span><span class="tool-cat">Calculators</span></div>
+          <h3>Nepal Income Tax Calculator</h3>
+          <p>Estimate annual income tax on taxable income using the FY 2083/84 unified slab rates, with a slab-by-slab breakdown.</p>
+          <div class="tool-source">Free calculator · On this page</div>
+          <a class="btn tool-btn" href="#" data-scroll-to="calc-tax">Use Calculator<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Calculators" data-search="depreciation calculator calculators build a year-by-year depreciation schedule by the straight-line (slm) or written-down-value (wdv) method for fixed assets. free calculator · on this page">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">DEP</span><span class="tool-cat">Calculators</span></div>
+          <h3>Depreciation Calculator</h3>
+          <p>Build a year-by-year depreciation schedule by the straight-line (SLM) or written-down-value (WDV) method for fixed assets.</p>
+          <div class="tool-source">Free calculator · On this page</div>
+          <a class="btn tool-btn" href="#" data-scroll-to="calc-dep">Use Calculator<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Company &amp; Compliance" data-search="ocr company search company &amp; compliance search the office of company registrar&#x27;s register to verify a company&#x27;s registration number, type, address and status. official · ocr.gov.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">OCR</span><span class="tool-cat">Company &amp; Compliance</span></div>
+          <h3>OCR Company Search</h3>
+          <p>Search the Office of Company Registrar&#x27;s register to verify a company&#x27;s registration number, type, address and status.</p>
+          <div class="tool-source">Official · ocr.gov.np</div>
+          <a class="btn tool-btn" href="https://ocr.gov.np/" target="_blank" rel="noopener">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Company &amp; Compliance" data-search="camis — company registration company &amp; compliance reserve a company name and handle incorporation and annual compliance filings online through ocr&#x27;s camis system. official · camis.ocr.gov.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">CAM</span><span class="tool-cat">Company &amp; Compliance</span></div>
+          <h3>CAMIS — Company Registration</h3>
+          <p>Reserve a company name and handle incorporation and annual compliance filings online through OCR&#x27;s CAMIS system.</p>
+          <div class="tool-source">Official · camis.ocr.gov.np</div>
+          <a class="btn tool-btn" href="https://camis.ocr.gov.np/" target="_blank" rel="noopener">Open CAMIS<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Company &amp; Compliance" data-search="social security fund (ssf) company &amp; compliance employer and contributor portals for ssf registration, monthly contributions (31% of basic salary) and benefit claims. official · ssf.gov.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">SSF</span><span class="tool-cat">Company &amp; Compliance</span></div>
+          <h3>Social Security Fund (SSF)</h3>
+          <p>Employer and contributor portals for SSF registration, monthly contributions (31% of basic salary) and benefit claims.</p>
+          <div class="tool-source">Official · ssf.gov.np</div>
+          <a class="btn tool-btn" href="https://ssf.gov.np/" target="_blank" rel="noopener">Open Portal<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Market &amp; Finance" data-search="nrb foreign exchange rates market &amp; finance nepal rastra bank&#x27;s official daily buying and selling rates for usd, eur, gbp, inr and other currencies against the rupee. official · nrb.org.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">FX</span><span class="tool-cat">Market &amp; Finance</span></div>
+          <h3>NRB Foreign Exchange Rates</h3>
+          <p>Nepal Rastra Bank&#x27;s official daily buying and selling rates for USD, EUR, GBP, INR and other currencies against the rupee.</p>
+          <div class="tool-source">Official · nrb.org.np</div>
+          <a class="btn tool-btn" href="https://www.nrb.org.np/" target="_blank" rel="noopener">Open Rates<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Market &amp; Finance" data-search="nepse — nepal stock exchange market &amp; finance live market summary, indices, listed companies, floorsheet and corporate actions from nepal&#x27;s stock exchange. official · nepalstock.com.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">NEP</span><span class="tool-cat">Market &amp; Finance</span></div>
+          <h3>NEPSE — Nepal Stock Exchange</h3>
+          <p>Live market summary, indices, listed companies, floorsheet and corporate actions from Nepal&#x27;s stock exchange.</p>
+          <div class="tool-source">Official · nepalstock.com.np</div>
+          <a class="btn tool-btn" href="https://www.nepalstock.com.np/" target="_blank" rel="noopener">Open NEPSE<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Market &amp; Finance" data-search="sebon — securities board market &amp; finance the securities regulator&#x27;s notices, approved ipos, licensed brokers and investor education material. official · sebon.gov.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">SEB</span><span class="tool-cat">Market &amp; Finance</span></div>
+          <h3>SEBON — Securities Board</h3>
+          <p>The securities regulator&#x27;s notices, approved IPOs, licensed brokers and investor education material.</p>
+          <div class="tool-source">Official · sebon.gov.np</div>
+          <a class="btn tool-btn" href="https://www.sebon.gov.np/" target="_blank" rel="noopener">Open SEBON<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Market &amp; Finance" data-search="meroshare (cdsc) market &amp; finance apply for ipos/fpos and rights shares, view your demat holdings and approve edis transfers through cdsc&#x27;s investor portal. official · meroshare.cdsc.com.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">MS</span><span class="tool-cat">Market &amp; Finance</span></div>
+          <h3>MeroShare (CDSC)</h3>
+          <p>Apply for IPOs/FPOs and rights shares, view your DEMAT holdings and approve EDIS transfers through CDSC&#x27;s investor portal.</p>
+          <div class="tool-source">Official · meroshare.cdsc.com.np</div>
+          <a class="btn tool-btn" href="https://meroshare.cdsc.com.np/" target="_blank" rel="noopener">Open MeroShare<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Market &amp; Finance" data-search="cdsc ipo result market &amp; finance check ipo allotment results by boid on cds and clearing limited&#x27;s official result portal. official · iporesult.cdsc.com.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">IPO</span><span class="tool-cat">Market &amp; Finance</span></div>
+          <h3>CDSC IPO Result</h3>
+          <p>Check IPO allotment results by BOID on CDS and Clearing Limited&#x27;s official result portal.</p>
+          <div class="tool-source">Official · iporesult.cdsc.com.np</div>
+          <a class="btn tool-btn" href="https://iporesult.cdsc.com.np/" target="_blank" rel="noopener">Check Result<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Study Resources" data-search="ican — chartered accountants of nepal study resources the institute of chartered accountants of nepal: ca course, syllabus, exam notices, nfrs/nsa standards and member resources. official · en.ican.org.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">CA</span><span class="tool-cat">Study Resources</span></div>
+          <h3>ICAN — Chartered Accountants of Nepal</h3>
+          <p>The Institute of Chartered Accountants of Nepal: CA course, syllabus, exam notices, NFRS/NSA standards and member resources.</p>
+          <div class="tool-source">Official · en.ican.org.np</div>
+          <a class="btn tool-btn" href="https://en.ican.org.np/" target="_blank" rel="noopener">Open ICAN<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Study Resources" data-search="ican student portal study resources student login for suggested answers, pre-exam tests, revision papers and learning materials for cap i, ii and iii. official · en.ican.org.np">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">STU</span><span class="tool-cat">Study Resources</span></div>
+          <h3>ICAN Student Portal</h3>
+          <p>Student login for suggested answers, pre-exam tests, revision papers and learning materials for CAP I, II and III.</p>
+          <div class="tool-source">Official · en.ican.org.np</div>
+          <a class="btn tool-btn" href="https://en.ican.org.np/student" target="_blank" rel="noopener">Open Portal<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Study Resources" data-search="english/roman to nepali unicode study resources type in english/roman and convert instantly to nepali unicode or preeti font — useful for nepali documents, letters and filings. by ca. bipin sharma · free tool">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">ने</span><span class="tool-cat">Study Resources</span></div>
+          <h3>English/Roman to Nepali Unicode</h3>
+          <p>Type in English/Roman and convert instantly to Nepali Unicode or Preeti font — useful for Nepali documents, letters and filings.</p>
+          <div class="tool-source">By CA. Bipin Sharma · Free tool</div>
+          <a class="btn tool-btn" href="#" data-post="englishroman-to-nepali-unicodepreeti">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Study Resources" data-search="bulk pdf downloader (bookmark) study resources drag a bookmarklet to your bookmarks bar, then collect and download every pdf linked on any webpage in one go. by ca. bipin sharma · guide">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">PDF</span><span class="tool-cat">Study Resources</span></div>
+          <h3>Bulk PDF Downloader (Bookmark)</h3>
+          <p>Drag a bookmarklet to your bookmarks bar, then collect and download every PDF linked on any webpage in one go.</p>
+          <div class="tool-source">By CA. Bipin Sharma · Guide</div>
+          <a class="btn tool-btn" href="#" data-post="bulk-pdf-downloader-from-any-webpage">Read Guide<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+        <article class="tool-card" data-category="Study Resources" data-search="cap iii notes &amp; revision blogs study resources my revision notes and summaries on nfrs, nsa, afr, taxation and budget updates for ca students preparing for exams. by ca. bipin sharma · blogs">
+          <div class="tool-top"><span class="tool-ico" aria-hidden="true">CAP</span><span class="tool-cat">Study Resources</span></div>
+          <h3>CAP III Notes &amp; Revision Blogs</h3>
+          <p>My revision notes and summaries on NFRS, NSA, AFR, taxation and budget updates for CA students preparing for exams.</p>
+          <div class="tool-source">By CA. Bipin Sharma · Blogs</div>
+          <a class="btn tool-btn" href="#" data-view="blogs">Read Blogs<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
+        </article>
+      </div>
+      <p class="tools-empty" id="toolEmpty" hidden>No tools match your search. Try a different keyword or category.</p>
+      <p class="tools-note">External tools open on the official websites of the Inland Revenue Department, Office of Company Registrar, Nepal Rastra Bank, SEBON, NEPSE, CDSC, SSF and ICAN. Always confirm you are on the official domain before entering login credentials or personal details.</p>
+
+      <div class="calc-head">
+        <h2>Free Calculators</h2>
+        <p>Quick, no-sign-up calculators for everyday finance and accounting work in Nepal. Results update as you type and are estimates for study and planning — confirm final figures with the relevant Act, bank or the IRD.</p>
+      </div>
+      <div class="calc-grid">
+
+        <div class="calc" id="calc-emi">
+          <h3>EMI / Loan Calculator</h3>
+          <p class="calc-sub">Monthly instalment on a reducing-balance loan.</p>
+          <div class="calc-fields">
+            <div class="calc-field"><label for="emiPrincipal">Loan amount (Rs.)</label><input id="emiPrincipal" aria-label="Loan amount (Rs.)" type="number" min="0" step="any" value="1000000" inputmode="decimal"></div>
+            <div class="calc-field"><label for="emiRate">Interest rate (% per year)</label><input id="emiRate" aria-label="Interest rate (% per year)" type="number" min="0" step="any" value="10" inputmode="decimal"></div>
+            <div class="calc-field wide"><label for="emiMonths">Tenure (months)</label><input id="emiMonths" aria-label="Tenure (months)" type="number" min="1" step="1" value="60" inputmode="numeric"></div>
+          </div>
+          <div class="calc-result" aria-live="polite">
+            <div class="calc-main-label">Monthly EMI</div>
+            <div class="calc-main" id="emiOut">Rs. 0</div>
+            <div class="calc-rows">
+              <div><span>Total interest</span><strong id="emiInterest">Rs. 0</strong></div>
+              <div><span>Total payable</span><strong id="emiTotal">Rs. 0</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc" id="calc-vat">
+          <h3>VAT Calculator (Nepal)</h3>
+          <p class="calc-sub">Add VAT to a price, or extract VAT from a VAT-inclusive amount.</p>
+          <div class="calc-fields">
+            <div class="calc-field"><label for="vatAmount">Amount (Rs.)</label><input id="vatAmount" aria-label="Amount (Rs.)" type="number" min="0" step="any" value="100000" inputmode="decimal"></div>
+            <div class="calc-field"><label for="vatRate">VAT rate (%)</label><input id="vatRate" aria-label="VAT rate (%)" type="number" min="0" step="any" value="13" inputmode="decimal"></div>
+            <div class="calc-field wide"><label for="vatMode">Calculation</label>
+              <select id="vatMode" aria-label="Calculation">
+                <option value="add" selected>Amount excludes VAT — add VAT</option>
+                <option value="remove">Amount includes VAT — extract VAT</option>
+              </select>
+            </div>
+          </div>
+          <div class="calc-result" aria-live="polite">
+            <div class="calc-main-label" id="vatMainLabel">Total incl. VAT</div>
+            <div class="calc-main" id="vatOut">Rs. 0</div>
+            <div class="calc-rows">
+              <div><span>Taxable amount</span><strong id="vatBase">Rs. 0</strong></div>
+              <div><span>VAT amount</span><strong id="vatTax">Rs. 0</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc" id="calc-tax">
+          <h3>Nepal Income Tax Calculator</h3>
+          <p class="calc-sub">FY 2083/84 unified individual slabs: 1% up to Rs. 10 lakh, 10% to 15 lakh, 20% to 25 lakh, 27% to 40 lakh, 29% above.</p>
+          <div class="calc-fields">
+            <div class="calc-field"><label for="taxIncome">Annual taxable income (Rs.)</label><input id="taxIncome" aria-label="Annual taxable income (Rs.)" type="number" min="0" step="any" value="1200000" inputmode="decimal"></div>
+            <div class="calc-field"><label for="taxSsf">SSF contributor?</label>
+              <select id="taxSsf" aria-label="SSF contributor?">
+                <option value="no" selected>No — 1% social security tax applies</option>
+                <option value="yes">Yes — 1% first band waived</option>
+              </select>
+            </div>
+          </div>
+          <div class="calc-result" aria-live="polite">
+            <div class="calc-main-label">Estimated annual tax</div>
+            <div class="calc-main" id="taxOut">Rs. 0</div>
+            <div class="calc-rows">
+              <div><span>Effective tax rate</span><strong id="taxRate">0%</strong></div>
+              <div><span>Income after tax (per month)</span><strong id="taxMonthly">Rs. 0</strong></div>
+            </div>
+          </div>
+          <div class="calc-table-wrap"><table class="calc-table" aria-label="Income tax slab breakdown">
+            <thead><tr><th>Slab</th><th>Rate</th><th>Tax</th></tr></thead>
+            <tbody id="taxSlabs"></tbody>
+          </table></div>
+          <p class="calc-note">Estimate on taxable income before deductions, rebates and credits (e.g. retirement contributions, insurance, female tax credit). Verify against the Finance Act 2083 and IRD guidance before filing.</p>
+        </div>
+
+        <div class="calc" id="calc-dep">
+          <h3>Depreciation Calculator</h3>
+          <p class="calc-sub">Year-by-year schedule by straight-line (SLM) or written-down-value (WDV) method.</p>
+          <div class="calc-fields">
+            <div class="calc-field"><label for="depCost">Asset cost (Rs.)</label><input id="depCost" aria-label="Asset cost (Rs.)" type="number" min="0" step="any" value="500000" inputmode="decimal"></div>
+            <div class="calc-field"><label for="depSalvage">Salvage / residual value (Rs.)</label><input id="depSalvage" aria-label="Salvage / residual value (Rs.)" type="number" min="0" step="any" value="50000" inputmode="decimal"></div>
+            <div class="calc-field"><label for="depLife">Useful life (years)</label><input id="depLife" aria-label="Useful life (years)" type="number" min="1" max="30" step="1" value="5" inputmode="numeric"></div>
+            <div class="calc-field"><label for="depRate">WDV rate (% per year)</label><input id="depRate" aria-label="WDV rate (% per year)" type="number" min="0" step="any" value="25" inputmode="decimal"></div>
+            <div class="calc-field wide"><label for="depMethod">Method</label>
+              <select id="depMethod" aria-label="Method">
+                <option value="slm" selected>Straight-line (SLM)</option>
+                <option value="wdv">Written-down value (WDV)</option>
+              </select>
+            </div>
+          </div>
+          <div class="calc-result" aria-live="polite">
+            <div class="calc-main-label" id="depMainLabel">Depreciation per year</div>
+            <div class="calc-main" id="depOut">Rs. 0</div>
+            <div class="calc-rows">
+              <div><span>Total depreciation</span><strong id="depTotal">Rs. 0</strong></div>
+              <div><span>Closing book value</span><strong id="depClosing">Rs. 0</strong></div>
+            </div>
+          </div>
+          <div class="calc-table-wrap"><table class="calc-table" aria-label="Depreciation schedule">
+            <thead><tr><th>Year</th><th>Opening</th><th>Depreciation</th><th>Closing</th></tr></thead>
+            <tbody id="depRows"></tbody>
+          </table></div>
+          <p class="calc-note">For study purposes. Tax depreciation in Nepal follows the asset-pool rates in Schedule 2 of the Income Tax Act 2058, which may differ from accounting depreciation under NFRS.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</main>
+
 <!-- ================= PRIVACY POLICY ================= -->
 <main class="view" id="view-privacy">
   <section class="page-hero">
@@ -6605,6 +7007,7 @@ from other than investment made in foreign country</span></a></span></h2> <table
       <ul class="footer-links">
         <li><a href="#home" data-view="home">HOME</a></li>
         <li><a href="#blogs" data-view="blogs">BLOGS</a></li>
+        <li><a href="#tools" data-view="tools">TOOLS</a></li>
         <li><a href="#contact" data-view="contact">CONTACT</a></li>
         <li><a href="#privacy" data-view="privacy">PRIVACY POLICY</a></li>
       </ul>
@@ -6694,10 +7097,19 @@ from other than investment made in foreign country</span></a></span></h2> <table
     blogs: document.getElementById("view-blogs"),
     post: document.getElementById("view-post"),
     contact: document.getElementById("view-contact"),
+    tools: document.getElementById("view-tools"),
     privacy: document.getElementById("view-privacy")
   };
   var currentView = "home";
   var DEFAULT_TITLE = "CA. Bipin Sharma | Chartered Accountant in Nepal \u2013 Audit, Tax & NFRS";
+  var metaDesc = document.querySelector('meta[name="description"]');
+  var DEFAULT_DESC = metaDesc ? metaDesc.getAttribute("content") : "";
+  var VIEW_META = {
+    tools: {
+      title: "Tools for Finance & Accounting Students in Nepal | CA. Bipin Sharma",
+      desc: "Free tools for finance and accounting students in Nepal: IRD PAN search, taxpayer portal, OCR company search, Excel add-ins, EMI, VAT, income tax and depreciation calculators, NRB exchange rates, NEPSE, MeroShare and ICAN resources."
+    }
+  };
   /* Scroll a TOC target into view, clear of the fixed header */
   function scrollToTarget(target, instant){
     var offset = (header ? header.offsetHeight : 72) + 16;
@@ -6715,7 +7127,10 @@ from other than investment made in foreign country</span></a></span></h2> <table
   function showView(name, hash){
     if (!views[name]) name = "home";
     currentView = name;
-    if (name !== "post") document.title = DEFAULT_TITLE;
+    if (name !== "post"){
+      document.title = (VIEW_META[name] && VIEW_META[name].title) || DEFAULT_TITLE;
+      if (metaDesc) metaDesc.setAttribute("content", (VIEW_META[name] && VIEW_META[name].desc) || DEFAULT_DESC);
+    }
     document.body.className = "view-" + name;
     Object.keys(views).forEach(function(k){ views[k].classList.toggle("active", k === name); });
     var navName = (name === "post") ? "blogs" : name;
@@ -7113,6 +7528,135 @@ from other than investment made in foreign country</span></a></span></h2> <table
       status.className = "form-status";
       status.textContent = "Sending your message to mail@bipin-sharma.com.np\u2026";
       /* No preventDefault: the browser posts the form to FormSubmit. */
+    });
+  })();
+
+
+  /* ---------- Tools page: search/filter + calculators ---------- */
+  (function(){
+    var grid = document.getElementById("toolGrid");
+    if (!grid) return;
+    var cards = Array.prototype.slice.call(grid.querySelectorAll(".tool-card"));
+    var search = document.getElementById("toolSearch");
+    var count = document.getElementById("toolCount");
+    var empty = document.getElementById("toolEmpty");
+    var filters = Array.prototype.slice.call(document.querySelectorAll(".tools-filter"));
+    var activeFilter = "All Tools";
+    function applyFilter(){
+      var q = (search.value || "").trim().toLowerCase();
+      var shown = 0;
+      cards.forEach(function(card){
+        var okCat = activeFilter === "All Tools" || card.getAttribute("data-category") === activeFilter;
+        var okQ = !q || (card.getAttribute("data-search") || "").indexOf(q) !== -1;
+        var show = okCat && okQ;
+        card.hidden = !show;
+        if (show) shown++;
+      });
+      count.textContent = shown + (shown === 1 ? " tool" : " tools") +
+        (activeFilter !== "All Tools" ? " in " + activeFilter : "");
+      empty.hidden = shown !== 0;
+    }
+    search.addEventListener("input", applyFilter);
+    filters.forEach(function(btn){
+      btn.addEventListener("click", function(){
+        activeFilter = btn.getAttribute("data-filter");
+        filters.forEach(function(b){
+          var on = b === btn;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        applyFilter();
+      });
+    });
+    /* Calculator cards scroll to their widget without touching the hash route */
+    document.querySelectorAll("[data-scroll-to]").forEach(function(link){
+      link.addEventListener("click", function(e){
+        e.preventDefault();
+        var target = document.getElementById(link.getAttribute("data-scroll-to"));
+        if (target) scrollToTarget(target, false);
+      });
+    });
+
+    function num(id){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) && v > 0 ? v : 0; }
+    function rs(v){ return "Rs. " + Math.round(v).toLocaleString("en-IN"); }
+    function set(id, text){ document.getElementById(id).textContent = text; }
+    function on(ids, fn){ ids.forEach(function(id){
+      document.getElementById(id).addEventListener("input", fn);
+      document.getElementById(id).addEventListener("change", fn);
+    }); fn(); }
+
+    /* EMI */
+    on(["emiPrincipal","emiRate","emiMonths"], function(){
+      var p = num("emiPrincipal"), annual = num("emiRate");
+      var n = Math.max(1, Math.round(num("emiMonths")) || 1);
+      var r = annual / 1200;
+      var emi = r > 0 ? p * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1) : p / n;
+      set("emiOut", rs(emi));
+      set("emiInterest", rs(Math.max(0, emi * n - p)));
+      set("emiTotal", rs(emi * n));
+    });
+
+    /* VAT */
+    on(["vatAmount","vatRate","vatMode"], function(){
+      var amt = num("vatAmount"), rate = num("vatRate") / 100;
+      var mode = document.getElementById("vatMode").value;
+      var base, vat, total;
+      if (mode === "remove"){ total = amt; base = rate >= 0 ? amt / (1 + rate) : amt; vat = total - base; }
+      else { base = amt; vat = amt * rate; total = base + vat; }
+      set("vatMainLabel", mode === "remove" ? "Taxable amount (excl. VAT)" : "Total incl. VAT");
+      set("vatOut", rs(mode === "remove" ? base : total));
+      set("vatBase", rs(base));
+      set("vatTax", rs(vat));
+    });
+
+    /* Nepal income tax — FY 2083/84 unified slabs */
+    on(["taxIncome","taxSsf"], function(){
+      var income = num("taxIncome");
+      var ssf = document.getElementById("taxSsf").value === "yes";
+      var slabs = [
+        { upto: 1000000, rate: ssf ? 0 : 0.01, label: "Up to Rs. 10,00,000" },
+        { upto: 1500000, rate: 0.10, label: "Rs. 10,00,001 – 15,00,000" },
+        { upto: 2500000, rate: 0.20, label: "Rs. 15,00,001 – 25,00,000" },
+        { upto: 4000000, rate: 0.27, label: "Rs. 25,00,001 – 40,00,000" },
+        { upto: Infinity, rate: 0.29, label: "Above Rs. 40,00,000" }
+      ];
+      var tax = 0, prev = 0, rows = "";
+      slabs.forEach(function(s){
+        var taxable = Math.max(0, Math.min(income, s.upto) - prev);
+        var slabTax = taxable * s.rate;
+        tax += slabTax;
+        rows += "<tr><td>" + s.label + "</td><td>" + Math.round(s.rate * 100) + "%</td><td>" + rs(slabTax) + "</td></tr>";
+        prev = s.upto;
+      });
+      document.getElementById("taxSlabs").innerHTML = rows;
+      set("taxOut", rs(tax));
+      set("taxRate", income > 0 ? (tax / income * 100).toFixed(2) + "%" : "0%");
+      set("taxMonthly", rs(Math.max(0, income - tax) / 12));
+    });
+
+    /* Depreciation SLM / WDV */
+    on(["depCost","depSalvage","depLife","depRate","depMethod"], function(){
+      var cost = num("depCost");
+      var salvage = Math.min(num("depSalvage"), cost);
+      var life = Math.min(30, Math.max(1, Math.round(num("depLife")) || 1));
+      var rate = num("depRate") / 100;
+      var method = document.getElementById("depMethod").value;
+      var opening = cost, total = 0, rows = "", firstYear = 0;
+      for (var year = 1; year <= life; year++){
+        var dep;
+        if (method === "wdv") dep = Math.min(opening * rate, Math.max(0, opening - salvage));
+        else dep = Math.min((cost - salvage) / life, Math.max(0, opening - salvage));
+        if (year === 1) firstYear = dep;
+        var closing = opening - dep;
+        total += dep;
+        rows += "<tr><td>Year " + year + "</td><td>" + rs(opening) + "</td><td>" + rs(dep) + "</td><td>" + rs(closing) + "</td></tr>";
+        opening = closing;
+      }
+      document.getElementById("depRows").innerHTML = rows;
+      set("depMainLabel", method === "wdv" ? "Depreciation in Year 1" : "Depreciation per year");
+      set("depOut", rs(firstYear));
+      set("depTotal", rs(total));
+      set("depClosing", rs(opening));
     });
   })();
 
