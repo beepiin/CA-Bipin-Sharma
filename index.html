@@ -18,16 +18,23 @@
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="CA. Bipin Sharma" />
 <meta property="og:title" content="CA. Bipin Sharma | Chartered Accountant in Nepal – Audit, Tax &amp; NFRS" />
-<meta property="og:description" content="Chartered Accountant in Nepal helping businesses with audit, tax and NFRS compliance. Expert blogs on Nepal taxation, ICAN and finance." />
+<meta property="og:description" content="CA. Bipin Sharma is a Chartered Accountant in Nepal helping businesses with audit &amp; assurance, tax, NFRS implementation and advisory. Read expert blogs on Nepal taxation, ICAN, NFRS and budget updates, and use free tools like the VBA Add-ins Pack, English to Preeti converter and =GetPanInfo() Excel add-in." />
 <meta property="og:url" content="https://bipin-sharma.com.np/" />
-<meta property="og:image" content="https://bipin-sharma.com.np/assets/Website-1.png" />
-<meta property="og:image:alt" content="CA. Bipin Sharma, Chartered Accountant in Nepal" />
+<meta property="og:image" content="https://bipin-sharma.com.np/assets/og-image.jpg" />
+<meta property="og:image:secure_url" content="https://bipin-sharma.com.np/assets/og-image.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="CA. Bipin Sharma, Chartered Accountant in Nepal — Audit, Tax and NFRS" />
 <meta property="og:locale" content="en_US" />
+<link rel="image_src" href="https://bipin-sharma.com.np/assets/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@beepiinofficial" />
+<meta name="twitter:creator" content="@beepiinofficial" />
 <meta name="twitter:title" content="CA. Bipin Sharma | Chartered Accountant in Nepal – Audit, Tax &amp; NFRS" />
-<meta name="twitter:description" content="Chartered Accountant in Nepal helping businesses with audit, tax and NFRS compliance." />
-<meta name="twitter:image" content="https://bipin-sharma.com.np/assets/Website-1.png" />
-<meta name="twitter:image:alt" content="CA. Bipin Sharma, Chartered Accountant in Nepal" />
+<meta name="twitter:description" content="CA. Bipin Sharma is a Chartered Accountant in Nepal helping businesses with audit &amp; assurance, tax, NFRS implementation and advisory. Expert blogs and free finance tools." />
+<meta name="twitter:image" content="https://bipin-sharma.com.np/assets/og-image.jpg" />
+<meta name="twitter:image:alt" content="CA. Bipin Sharma, Chartered Accountant in Nepal — Audit, Tax and NFRS" />
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -40,7 +47,7 @@
    "jobTitle": "Chartered Accountant",
    "description": "Chartered Accountant in Nepal helping businesses with audit, tax and NFRS compliance.",
    "url": "https://bipin-sharma.com.np/",
-   "image": "https://bipin-sharma.com.np/assets/Website-1.png",
+   "image": "https://bipin-sharma.com.np/assets/og-image.jpg",
    "email": "mail@bipin-sharma.com.np",
    "telephone": "+977-9845814621",
    "address": {
@@ -923,6 +930,42 @@
   .tool-contents .file{font-weight:800;color:var(--ink);font-size:15.5px;word-break:break-all}
   .tool-contents p{margin:4px 0 0;color:var(--grey);font-size:15px;line-height:1.7}
   @media (max-width:640px){.tool-detail-section{padding:40px 0 80px}}
+
+  /* ---------- Tools search ---------- */
+  .tools-search{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin-bottom:14px}
+  .tools-search input{
+    flex:1 1 240px;font-family:inherit;font-size:16px;color:var(--ink);
+    border:1.5px solid #cfd6e0;border-radius:999px;padding:13px 22px;outline:none;background:#fff;
+  }
+  .tools-search input:focus{border-color:var(--mint)}
+  .tools-count{color:var(--grey);font-size:14.5px;margin-bottom:30px}
+  .tools-empty{color:var(--grey);font-size:16px;text-align:center;padding:40px 0}
+
+  /* ---------- Share buttons (blog posts & tool pages) ---------- */
+  .share-bar{
+    display:flex;flex-wrap:wrap;align-items:center;gap:10px;
+    margin:0 0 30px;padding:16px 18px;
+    background:var(--pale);border:1.5px solid #d5e6dc;border-radius:14px;
+  }
+  .share-label{font-weight:800;font-size:14.5px;color:var(--ink);margin-right:2px}
+  .share-btn{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:inherit;font-size:14px;font-weight:700;line-height:1;
+    color:var(--ink);background:#fff;border:1.5px solid #22304a;border-radius:999px;
+    padding:10px 16px;cursor:pointer;text-decoration:none;
+    transition:background .25s,color .25s,border-color .25s,transform .25s;
+  }
+  .share-btn svg{width:16px;height:16px;flex-shrink:0}
+  .share-btn:hover,.share-btn:focus-visible{
+    background:var(--mint-bright);border-color:var(--mint-bright);color:#0b1220;transform:translateY(-2px);
+  }
+  .share-btn.copied{background:var(--navy);border-color:var(--navy);color:var(--mint-bright)}
+  @media (max-width:640px){
+    .share-bar{padding:14px;gap:8px}
+    .share-label{flex-basis:100%}
+    .share-btn{padding:9px 13px;font-size:13.5px}
+  }
+  @media (prefers-reduced-motion:reduce){.share-btn{transition:none}.share-btn:hover{transform:none}}
 </style>
 </head>
 <body>
@@ -6425,22 +6468,26 @@ from other than investment made in foreign country</span></a></span></h2> <table
   <section class="tools-section">
     <div class="container">
       <p class="tools-intro">Three tools I built and use in my own <strong>audit, tax and accounting work</strong> — download the Excel add-ins, convert English/Roman text to Preeti or Nepali Unicode, or pull IRD-registered PAN details straight into Excel.</p>
+      <div class="tools-search">
+        <input id="toolSearch" type="search" placeholder="Search tools… (e.g. Preeti, PAN, Excel)" aria-label="Search tools">
+      </div>
+      <p class="tools-count" id="toolCount" role="status" aria-live="polite">3 tools</p>
       <div class="tools-grid" id="toolGrid">
-        <article class="tool-card">
+        <article class="tool-card" data-search="vba add-ins pack excel addin add-ins download zip wst macro tools sky date converter bs ad bikram sambat nepali date kutools mlookup lookup google translator ird details legacy unicode sajan nepali functions modelling finance accounting">
           <div class="tool-top"><span class="tool-ico" aria-hidden="true">VBA</span><span class="tool-cat">Excel &amp; Add-ins</span></div>
           <h3><a href="#tool/vba-addins-pack" data-tool="vba-addins-pack">VBA Add-ins Pack (Excel)</a></h3>
           <p>My downloadable Excel VBA add-ins bundle for finance work — financial modelling macros and a BS/AD (Sky Date) converter for Nepali dates.</p>
           <div class="tool-source">By CA. Bipin Sharma · ZIP download</div>
           <a class="btn tool-btn" href="#tool/vba-addins-pack" data-tool="vba-addins-pack">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
         </article>
-        <article class="tool-card">
+        <article class="tool-card" data-search="english to preeti nepali unicode roman converter convert typing type nepali font document letter filing online tool">
           <div class="tool-top"><span class="tool-ico" aria-hidden="true">ने</span><span class="tool-cat">Nepali Typing</span></div>
           <h3><a href="#tool/english-to-preeti" data-tool="english-to-preeti">English to Preeti / Nepali Unicode</a></h3>
           <p>Type in English/Roman and convert instantly to Preeti font or Nepali Unicode — useful for Nepali documents, letters and filings.</p>
           <div class="tool-source">By CA. Bipin Sharma · Free tool</div>
           <a class="btn tool-btn" href="#tool/english-to-preeti" data-tool="english-to-preeti">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
         </article>
-        <article class="tool-card">
+        <article class="tool-card" data-search="getpaninfo getpanname pan vat ird excel add-in addin business details registered organisation organization tax reporting nepal download">
           <div class="tool-top"><span class="tool-ico" aria-hidden="true">PAN</span><span class="tool-cat">Excel &amp; Add-ins</span></div>
           <h3><a href="#tool/getpaninfo" data-tool="getpaninfo">=GetPanInfo() Excel Add-in</a></h3>
           <p>Fetch IRD-registered business details straight into Excel from a PAN/VAT number and auto-fill organisation details for tax reporting.</p>
@@ -6448,6 +6495,7 @@ from other than investment made in foreign country</span></a></span></h2> <table
           <a class="btn tool-btn" href="#tool/getpaninfo" data-tool="getpaninfo">Open Tool<span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></span></a>
         </article>
       </div>
+      <p class="tools-empty" id="toolEmpty" hidden>No tools match your search. Try “Preeti”, “PAN” or “Excel”.</p>
     </div>
   </section>
 </main>
@@ -6951,10 +6999,33 @@ from other than investment made in foreign country</span></a></span></h2> <table
   var DEFAULT_TITLE = "CA. Bipin Sharma | Chartered Accountant in Nepal \u2013 Audit, Tax & NFRS";
   var metaDesc = document.querySelector('meta[name="description"]');
   var DEFAULT_DESC = metaDesc ? metaDesc.getAttribute("content") : "";
+  var SITE_URL = "https://bipin-sharma.com.np/";
+  var DEFAULT_IMAGE = SITE_URL + "assets/og-image.jpg";
   var VIEW_META = {
+    home: {
+      title: DEFAULT_TITLE,
+      desc: DEFAULT_DESC,
+      url: SITE_URL
+    },
+    blogs: {
+      title: "Blogs — Nepal Taxation, ICAN, NFRS & Budget Updates | CA. Bipin Sharma",
+      desc: "Expert blogs by CA. Bipin Sharma on Nepal taxation, VAT, income tax, ICAN CAP III notes, NFRS, NSA, Nepal budget and finance updates.",
+      url: SITE_URL + "#blogs"
+    },
     tools: {
       title: "Tools — VBA Add-ins Pack, English to Preeti & GetPanInfo | CA. Bipin Sharma",
-      desc: "Three free tools by CA. Bipin Sharma: the VBA Add-ins Pack for Excel, an English to Preeti / Nepali Unicode converter, and the =GetPanInfo() Excel add-in for IRD PAN details."
+      desc: "Three free tools by CA. Bipin Sharma: the VBA Add-ins Pack for Excel, an English to Preeti / Nepali Unicode converter, and the =GetPanInfo() Excel add-in for IRD PAN details.",
+      url: SITE_URL + "#tools"
+    },
+    contact: {
+      title: "Contact | CA. Bipin Sharma — Chartered Accountant in Nepal",
+      desc: "Contact CA. Bipin Sharma for audit & assurance, tax, NFRS implementation and advisory services in Nepal. Email mail@bipin-sharma.com.np or message on WhatsApp.",
+      url: SITE_URL + "#contact"
+    },
+    privacy: {
+      title: "Privacy Policy | CA. Bipin Sharma",
+      desc: "Privacy Policy of CA. Bipin Sharma's website — how contact-form, comment and enquiry information is handled.",
+      url: SITE_URL + "#privacy"
     }
   };
   var TOOL_META = {
@@ -6968,9 +7039,48 @@ from other than investment made in foreign country</span></a></span></h2> <table
     },
     "getpaninfo": {
       title: "=GetPanInfo() Excel Add-in — IRD PAN Details in Excel | CA. Bipin Sharma",
-      desc: "The =GetPanInfo() Excel add-in by CA. Bipin Sharma fetches IRD-registered business details into Excel from a PAN/VAT number. Install guide and free download."
+      desc: "The =GetPanInfo() Excel add-in by CA. Bipin Sharma fetches IRD-registered business details into Excel from a PAN/VAT number. Install guide and free download.",
+      image: SITE_URL + "assets/clone/blog-12.svg"
     }
   };
+  /* Keep document title + Open Graph / Twitter tags in sync with what is
+     on screen, so a copied/shared link carries the right photo, title and
+     description for this post/tool/page. */
+  function setMeta(selector, value){
+    var el = document.querySelector(selector);
+    if (el && value) el.setAttribute("content", value);
+  }
+  function setShareMeta(meta){
+    var title = meta.title || DEFAULT_TITLE;
+    var desc = meta.desc || DEFAULT_DESC;
+    var image = meta.image || DEFAULT_IMAGE;
+    var url = meta.url || SITE_URL;
+    document.title = title;
+    if (metaDesc) metaDesc.setAttribute("content", desc);
+    setMeta('meta[property="og:type"]', meta.type || "website");
+    setMeta('meta[property="og:title"]', title);
+    setMeta('meta[property="og:description"]', desc);
+    setMeta('meta[property="og:url"]', url);
+    setMeta('meta[property="og:image"]', image);
+    setMeta('meta[property="og:image:secure_url"]', image);
+    setMeta('meta[property="og:image:alt"]', meta.imageAlt || title);
+    setMeta('meta[name="twitter:title"]', title);
+    setMeta('meta[name="twitter:description"]', desc);
+    setMeta('meta[name="twitter:image"]', image);
+    setMeta('meta[name="twitter:image:alt"]', meta.imageAlt || title);
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute("href", url);
+  }
+  function absoluteImage(src){
+    if (!src) return DEFAULT_IMAGE;
+    if (/^https?:\/\//i.test(src)) return src;
+    return SITE_URL + src.replace(/^\.?\//, "");
+  }
+  function cleanText(text, max){
+    var t = (text || "").replace(/\s+/g, " ").trim();
+    if (max && t.length > max) t = t.slice(0, max - 1).replace(/\s+\S*$/, "") + "\u2026";
+    return t;
+  }
   /* Scroll a TOC target into view, clear of the fixed header */
   function scrollToTarget(target, instant){
     var offset = (header ? header.offsetHeight : 72) + 16;
@@ -6989,8 +7099,7 @@ from other than investment made in foreign country</span></a></span></h2> <table
     if (!views[name]) name = "home";
     currentView = name;
     if (name !== "post" && name !== "tool"){
-      document.title = (VIEW_META[name] && VIEW_META[name].title) || DEFAULT_TITLE;
-      if (metaDesc) metaDesc.setAttribute("content", (VIEW_META[name] && VIEW_META[name].desc) || DEFAULT_DESC);
+      setShareMeta(VIEW_META[name] || VIEW_META.home);
     }
     document.body.className = "view-" + name;
     Object.keys(views).forEach(function(k){ views[k].classList.toggle("active", k === name); });
@@ -7021,7 +7130,21 @@ from other than investment made in foreign country</span></a></span></h2> <table
       if (push === false) history.replaceState(null, "", h);
       else history.pushState(null, "", h);
     }
-    document.title = art.querySelector("h1").textContent + " | CA. Bipin Sharma";
+    var postTitle = cleanText(art.querySelector("h1").textContent);
+    var card = document.querySelector('.blog-card [data-post="' + slug + '"]');
+    card = card ? card.closest(".blog-card") : null;
+    var excerpt = card ? card.querySelector(".blog-card-body p") : null;
+    var firstPara = art.querySelector(".post-body p");
+    var hero = art.querySelector(".post-hero-img");
+    setShareMeta({
+      title: postTitle + " | CA. Bipin Sharma",
+      desc: cleanText(excerpt ? excerpt.textContent : (firstPara ? firstPara.textContent : ""), 200) ||
+        ("Read \u201c" + postTitle + "\u201d by CA. Bipin Sharma — Nepal taxation, audit, NFRS and finance insights."),
+      image: hero ? absoluteImage(hero.getAttribute("src")) : DEFAULT_IMAGE,
+      imageAlt: hero ? (hero.getAttribute("alt") || postTitle) : postTitle,
+      url: SITE_URL + "#post/" + slug,
+      type: "article"
+    });
   }
   function openTool(slug, push){
     var page = document.getElementById("tool-" + slug);
@@ -7033,11 +7156,16 @@ from other than investment made in foreign country</span></a></span></h2> <table
       if (push === false) history.replaceState(null, "", h);
       else history.pushState(null, "", h);
     }
-    var meta = TOOL_META[slug];
-    if (meta){
-      document.title = meta.title;
-      if (metaDesc) metaDesc.setAttribute("content", meta.desc);
-    }
+    var meta = TOOL_META[slug] || {};
+    var hero = page.querySelector(".post-hero-img");
+    setShareMeta({
+      title: meta.title || (cleanText(page.querySelector("h1").textContent) + " | CA. Bipin Sharma"),
+      desc: meta.desc || cleanText((page.querySelector(".banner-sub") || {}).textContent, 200),
+      image: meta.image || (hero ? absoluteImage(hero.getAttribute("src")) : DEFAULT_IMAGE),
+      imageAlt: meta.title || cleanText(page.querySelector("h1").textContent),
+      url: SITE_URL + "#tool/" + slug,
+      type: "website"
+    });
   }
   function routeFromHash(){
     var h = location.hash.replace(/^#/, "");
@@ -7073,7 +7201,6 @@ from other than investment made in foreign country</span></a></span></h2> <table
     var viewLink = e.target.closest ? e.target.closest("[data-view]") : null;
     if (viewLink){
       e.preventDefault();
-      document.title = "CA. Bipin Sharma | Chartered Accountant in Nepal \u2013 Audit, Tax & NFRS";
       showView(viewLink.getAttribute("data-view"));
       return;
     }
@@ -7224,6 +7351,106 @@ from other than investment made in foreign country</span></a></span></h2> <table
     emptyEl.hidden = shown !== 0;
   }
   if (searchInput) searchInput.addEventListener("input", applyBlogFilter);
+
+  /* ---------- Tool search ---------- */
+  var toolSearchInput = document.getElementById("toolSearch");
+  var toolCards = Array.prototype.slice.call(document.querySelectorAll(".tool-card"));
+  var toolCountEl = document.getElementById("toolCount");
+  var toolEmptyEl = document.getElementById("toolEmpty");
+  function applyToolFilter(){
+    var words = toolSearchInput.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    var shown = 0;
+    toolCards.forEach(function(card){
+      var haystack = ((card.getAttribute("data-search") || "") + " " + card.textContent).toLowerCase();
+      var show = words.every(function(w){ return haystack.indexOf(w) !== -1; });
+      card.style.display = show ? "" : "none";
+      if (show) shown++;
+    });
+    if (toolCountEl) toolCountEl.textContent = shown + (shown === 1 ? " tool" : " tools");
+    if (toolEmptyEl) toolEmptyEl.hidden = shown !== 0;
+  }
+  if (toolSearchInput) toolSearchInput.addEventListener("input", applyToolFilter);
+
+  /* ---------- Share buttons on every blog post & tool page ----------
+     Prefilled with the post/tool title and its canonical link, so sharing
+     works even where a crawler does not run this page's JavaScript. */
+  var SHARE_ICONS = {
+    facebook: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg>',
+    whatsapp: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path fill="currentColor" stroke="none" transform="translate(4.6 4.6) scale(0.62)" d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>',
+    x: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-6.4L6.4 22H3.2l7.3-8.3L2.8 2h6.4l4.4 5.9L18.9 2zm-1.1 18h1.7L7.1 3.9H5.3L17.8 20z"/></svg>',
+    link: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.9 12c0-1.7 1.4-3.1 3.1-3.1h4V7H7c-2.8 0-5 2.2-5 5s2.2 5 5 5h4v-1.9H7c-1.7 0-3.1-1.4-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.7 0 3.1 1.4 3.1 3.1s-1.4 3.1-3.1 3.1h-4V17h4c2.8 0 5-2.2 5-5s-2.2-5-5-5z"/></svg>'
+  };
+  function buildShareBar(title, url){
+    var bar = document.createElement("div");
+    bar.className = "share-bar";
+    bar.setAttribute("aria-label", "Share this page");
+    var label = document.createElement("span");
+    label.className = "share-label";
+    label.textContent = "Share:";
+    bar.appendChild(label);
+    var links = [
+      ["facebook", "Facebook", "https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(url)],
+      ["whatsapp", "WhatsApp", "https://api.whatsapp.com/send?text=" + encodeURIComponent(title + "\n" + url)],
+      ["x", "X", "https://twitter.com/intent/tweet?text=" + encodeURIComponent(title) + "&url=" + encodeURIComponent(url)]
+    ];
+    links.forEach(function(item){
+      var a = document.createElement("a");
+      a.className = "share-btn";
+      a.href = item[2];
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.setAttribute("aria-label", "Share on " + item[1] + ": " + title);
+      a.innerHTML = SHARE_ICONS[item[0]] + "<span>" + item[1] + "</span>";
+      bar.appendChild(a);
+    });
+    var copyBtn = document.createElement("button");
+    copyBtn.type = "button";
+    copyBtn.className = "share-btn";
+    copyBtn.setAttribute("aria-label", "Copy link: " + title);
+    copyBtn.innerHTML = SHARE_ICONS.link + "<span>Copy link</span>";
+    copyBtn.addEventListener("click", function(){
+      var done = function(){
+        copyBtn.classList.add("copied");
+        copyBtn.querySelector("span").textContent = "Link copied!";
+        setTimeout(function(){
+          copyBtn.classList.remove("copied");
+          copyBtn.querySelector("span").textContent = "Copy link";
+        }, 2200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ fallbackCopy(); });
+      } else { fallbackCopy(); }
+      function fallbackCopy(){
+        var ta = document.createElement("textarea");
+        ta.value = url;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); done(); } catch (err) {}
+        document.body.removeChild(ta);
+      }
+    });
+    bar.appendChild(copyBtn);
+    return bar;
+  }
+  document.querySelectorAll(".post-article").forEach(function(article){
+    var slug = article.id.replace(/^post-/, "");
+    var title = cleanText(article.querySelector("h1").textContent);
+    var bar = buildShareBar(title, SITE_URL + "#post/" + slug);
+    var anchor = article.querySelector(".post-chips") || article.querySelector("h1");
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(bar, anchor.nextSibling);
+    else article.insertBefore(bar, article.firstChild);
+  });
+  document.querySelectorAll(".tool-page").forEach(function(page){
+    var slug = page.id.replace(/^tool-/, "");
+    var meta = TOOL_META[slug] || {};
+    var title = meta.title || cleanText(page.querySelector("h1").textContent);
+    var bar = buildShareBar(title, SITE_URL + "#tool/" + slug);
+    var anchor = page.querySelector(".post-chips");
+    if (anchor && anchor.parentNode) anchor.parentNode.insertBefore(bar, anchor.nextSibling);
+  });
   /* Comments after every blog post (stored on the visitor's device) */
   function loadComments(slug){
     try {
