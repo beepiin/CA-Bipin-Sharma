@@ -6825,6 +6825,23 @@ from other than investment made in foreign country</span></a></span></h2> <table
   </section>
 </main>
 
+<main class="view" id="view-notfound">
+  <section class="page-hero">
+    <div class="container">
+      <div class="banner" style="text-align:center;padding:56px 24px">
+        <div style="font-size:clamp(72px,14vw,120px);font-weight:900;line-height:1;color:var(--mint-bright)">404</div>
+        <h1 style="margin:12px 0 8px">Page Not Found</h1>
+        <p style="color:#c7d2e8;max-width:520px;margin:0 auto">Sorry, the page you are looking for does not exist or may have been moved.</p>
+        <div style="margin-top:26px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a class="btn" href="#" data-view="home">Go to Homepage</a>
+          <a class="btn" href="#blogs" data-view="blogs">Read Blogs</a>
+          <a class="btn" href="#tools" data-view="tools">Free Tools</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
 <!-- ================= FULL DESCRIPTION MODAL ================= -->
 <div class="detail-overlay" id="detailOverlay" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
   <div class="detail-panel">
@@ -7088,7 +7105,8 @@ from other than investment made in foreign country</span></a></span></h2> <table
     tool: document.getElementById("view-tool"),
     privacy: document.getElementById("view-privacy"),
     about: document.getElementById("view-about"),
-    disclaimer: document.getElementById("view-disclaimer")
+    disclaimer: document.getElementById("view-disclaimer"),
+    notfound: document.getElementById("view-notfound")
   };
   var currentView = "home";
   var DEFAULT_TITLE = "CA. Bipin Sharma | Chartered Accountant in Nepal \u2013 Audit, Tax & NFRS";
@@ -7126,6 +7144,11 @@ from other than investment made in foreign country</span></a></span></h2> <table
       title: "About | CA. Bipin Sharma — Chartered Accountant in Nepal",
       desc: "About CA. Bipin Sharma, a qualified Chartered Accountant (ICAN) helping businesses in Nepal with audit, tax and NFRS compliance.",
       url: SITE_URL + "#about"
+    },
+    notfound: {
+      title: "404 – Page Not Found | CA. Bipin Sharma",
+      desc: "The page you are looking for does not exist or may have been moved.",
+      url: SITE_URL
     },
     disclaimer: {
       title: "Disclaimer / Terms of Use | CA. Bipin Sharma",
@@ -7227,7 +7250,7 @@ from other than investment made in foreign country</span></a></span></h2> <table
   }
   function openPost(slug, push){
     var art = document.getElementById("post-" + slug);
-    if (!art){ showView("blogs"); return; }
+    if (!art){ showView("notfound", false); return; }
     document.querySelectorAll(".post-article").forEach(function(a){ a.hidden = (a !== art); });
     showView("post", false);
     var h = "#post/" + slug;
@@ -7253,7 +7276,7 @@ from other than investment made in foreign country</span></a></span></h2> <table
   }
   function openTool(slug, push){
     var page = document.getElementById("tool-" + slug);
-    if (!page){ showView("tools"); return; }
+    if (!page){ showView("notfound", false); return; }
     document.querySelectorAll(".tool-page").forEach(function(a){ a.hidden = (a !== page); });
     showView("tool", false);
     var h = "#tool/" + slug;
@@ -7285,6 +7308,7 @@ from other than investment made in foreign country</span></a></span></h2> <table
       requestAnimationFrame(function(){ scrollToTarget(target, true); });
       return;
     }
+    if (h){ showView("notfound", false); return; }
     showView("home", false);
   }
   window.addEventListener("hashchange", routeFromHash);

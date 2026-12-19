@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex, follow" />
+<meta name="theme-color" content="#0d1f42" />
+<link rel="icon" type="image/svg+xml" sizes="64x64" href="/assets/clone/favicon.svg" />
+<title>404 – Page Not Found | CA. Bipin Sharma</title>
+<style>
+  :root{--mint:#2fe673;--mint-bright:#3df08c;--navy:#0d1f42;--ink:#10131c;--grey:#6f7686;--pale:#e7f4f9}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--navy);color:#fff;min-height:100svh;display:flex;flex-direction:column}
+  header{padding:20px 24px}
+  .logo{color:#fff;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:.2px}
+  .logo span{color:var(--mint-bright)}
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center}
+  .card{max-width:560px}
+  .code{font-size:clamp(84px,18vw,148px);font-weight:900;line-height:1;color:var(--mint-bright);letter-spacing:-2px}
+  h1{font-size:clamp(26px,5vw,38px);margin:14px 0 10px}
+  p{color:#c7d2e8;font-size:16.5px;line-height:1.6}
+  .path{margin-top:14px;display:inline-block;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:7px 14px;font-size:14px;color:#e7f4f9;word-break:break-all;max-width:100%}
+  .actions{margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+  .btn{display:inline-block;text-decoration:none;font-weight:700;font-size:15.5px;padding:13px 26px;border-radius:999px;background:var(--mint-bright);color:#0b1220;transition:transform .15s ease,background .15s ease}
+  .btn:hover{background:var(--mint);transform:translateY(-1px)}
+  .btn.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.35)}
+  .btn.ghost:hover{border-color:var(--mint-bright);color:var(--mint-bright)}
+  footer{padding:20px 24px;text-align:center;color:#8fa1c2;font-size:13.5px}
+  footer a{color:#c7d2e8;text-decoration:none}
+  footer a:hover{color:var(--mint-bright)}
+</style>
+</head>
+<body>
+<header><a class="logo" href="/">CA. Bipin <span>Sharma</span></a></header>
+<main>
+  <div class="card">
+    <div class="code">404</div>
+    <h1>Page Not Found</h1>
+    <p>Sorry, the page you are looking for does not exist or may have been moved.</p>
+    <div class="path" id="badPath" hidden></div>
+    <div class="actions">
+      <a class="btn" href="/">Go to Homepage</a>
+      <a class="btn ghost" href="/#blogs">Read Blogs</a>
+      <a class="btn ghost" href="/#tools">Free Tools</a>
+    </div>
+  </div>
+</main>
+<footer>© CA. Bipin Sharma · <a href="/#contact">Contact</a> · <a href="/#privacy">Privacy Policy</a></footer>
+<script>
+  var p = location.pathname + location.search;
+  if (p && p !== '/404.html') {
+    var el = document.getElementById('badPath');
+    el.textContent = p;
+    el.hidden = false;
+  }
+</script>
+</body>
+</html>
