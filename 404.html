@@ -6,6 +6,19 @@
 <meta name="robots" content="noindex, follow" />
 <meta name="theme-color" content="#0d1f42" />
 <link rel="icon" type="image/svg+xml" sizes="64x64" href="/assets/clone/favicon.svg" />
+<script>
+  /* Clean-URL SPA routes: hand the path to index.html, which restores it
+     with history.replaceState so the address bar keeps /blogs etc. */
+  (function(){
+    var p = location.pathname;
+    var known = /^\/(blogs|tools|contact|privacy|about|disclaimer|home)\/?$/.test(p) ||
+                /^\/(post|tool)\/[a-z0-9][a-z0-9-]*\/?$/.test(p);
+    if (known){
+      try { sessionStorage.setItem("spa-redirect", p + location.search + location.hash); } catch(e){}
+      location.replace("/");
+    }
+  })();
+</script>
 <title>404 – Page Not Found | CA. Bipin Sharma</title>
 <style>
   :root{--mint:#2fe673;--mint-bright:#3df08c;--navy:#0d1f42;--ink:#10131c;--grey:#6f7686;--pale:#e7f4f9}
@@ -40,12 +53,12 @@
     <div class="path" id="badPath" hidden></div>
     <div class="actions">
       <a class="btn" href="/">Go to Homepage</a>
-      <a class="btn ghost" href="/#blogs">Read Blogs</a>
-      <a class="btn ghost" href="/#tools">Free Tools</a>
+      <a class="btn ghost" href="/blogs">Read Blogs</a>
+      <a class="btn ghost" href="/tools">Free Tools</a>
     </div>
   </div>
 </main>
-<footer>© CA. Bipin Sharma · <a href="/#contact">Contact</a> · <a href="/#privacy">Privacy Policy</a></footer>
+<footer>© CA. Bipin Sharma · <a href="/contact">Contact</a> · <a href="/privacy">Privacy Policy</a></footer>
 <script>
   var p = location.pathname + location.search;
   if (p && p !== '/404.html') {
