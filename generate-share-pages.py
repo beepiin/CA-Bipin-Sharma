@@ -44,12 +44,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 SITE = "https://bipin-sharma.com.np/"
-# Real JPEG photo of Bipin (GitHub avatar). Binary JPGs cannot be pushed
-# through the GitHub connector (UTF-8 only), so og:image must be a hosted
-# raster URL until assets/og-image.jpg is uploaded to the repo manually;
-# then set DEFAULT_IMAGE = SITE + "assets/og-image.jpg" (1200x630).
-DEFAULT_IMAGE = "https://avatars.githubusercontent.com/u/72366888?v=4&s=1200"
-DEFAULT_IMAGE_W, DEFAULT_IMAGE_H = "460", "460"
+# Default share photo = the photo/banner already on the site
+# (assets/og-image.svg, built from the hero photo) -- NOT the GitHub
+# profile photo (Bipin, 2026-12-19). Binary JPGs cannot be pushed through
+# the GitHub connector (UTF-8 only) and crawlers ignore SVG og:images, so
+# the site asset is served as a 1200x630 JPEG via the weserv image proxy.
+# Blog posts use their own attached thumbnail from share-images.json.
+DEFAULT_IMAGE = ("https://images.weserv.nl/?url=bipin-sharma.com.np/"
+                 "assets/og-image.svg&w=1200&h=630&output=jpg")
+DEFAULT_IMAGE_W, DEFAULT_IMAGE_H = "1200", "630"
 BLOGGER_FEED = "https://blogs.bipin-sharma.com.np/feeds/posts/default?alt=json&max-results=50"
 
 
@@ -185,6 +188,9 @@ def main():
                       "image: SHARE_IMAGES[slug] || DEFAULT_IMAGE,")
     src = src.replace('"image": "https://bipin-sharma.com.np/assets/og-image.svg"',
                       f'"image": "{DEFAULT_IMAGE}"')
+    # Never use the GitHub profile photo anywhere (JSON-LD included).
+    src = re.sub(r'"image": "https://avatars\.githubusercontent\.com/[^"]*"',
+                 f'"image": "{DEFAULT_IMAGE}"', src)
     # Root (home) static meta: real JPEG instead of SVG
     home_title = re.search(r"<title>(.*?)</title>", src).group(1)
     home_desc = re.search(r'<meta name="description" content="([^"]*)"', src).group(1)
