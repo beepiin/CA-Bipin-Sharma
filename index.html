@@ -947,6 +947,10 @@
   .tools-empty{color:var(--grey);font-size:16px;text-align:center;padding:40px 0}
 
   /* ---------- Share buttons (blog posts & tool pages) ---------- */
+.ad-slot{margin:18px auto;max-width:970px;min-height:0;text-align:center}
+body:not(.view-blogs):not(.view-post):not(.view-tools):not(.view-tool) .ad-slot,
+body:not(.view-blogs):not(.view-post):not(.view-tools):not(.view-tool) .google-auto-placed,
+body:not(.view-blogs):not(.view-post):not(.view-tools):not(.view-tool) ins.adsbygoogle{display:none!important}
   .share-bar{
     display:flex;flex-wrap:wrap;align-items:center;gap:10px;
     margin:0 0 30px;padding:16px 18px;
@@ -1217,6 +1221,7 @@
         <input id="blogSearch" type="search" placeholder="Search blogs…" aria-label="Search blogs">
       </div>
       <p class="blogs-count" id="blogCount">16 posts</p>
+      <div class="ad-slot" data-ad-slot aria-label="Advertisement"></div>
       <div class="blog-grid" id="blogGrid">
         <article class="blog-card" data-search="nepal infrastructure summit 2026 concludes: 105 eois worth rs 3.36 trillion and five mous — day 2 summary infrastructure investment nepal taxation day 2: 10 december 2026 (24 mangsir 2083), kathmandu table of contents overview the five mous signed what happens next an accountant&#x27;s take: eoi is not investment…" data-labels="Infrastructure|Investment|Nepal|Taxation">
           <a class="blog-thumb" href="/post/nepal-infrastructure-summit-2026-day-2-summary" data-post="nepal-infrastructure-summit-2026-day-2-summary" aria-label="Nepal Infrastructure Summit 2026 Concludes: 105 EoIs Worth Rs 3.36 Trillion and Five MoUs — Day 2 Summary"><img src="assets/clone/blog-0.svg" alt="Nepal Infrastructure Summit 2026 Concludes: 105 EoIs Worth Rs 3.36 Trillion and Five MoUs — Day 2 Summary" loading="lazy"></a>
@@ -6477,6 +6482,7 @@ from other than investment made in foreign country</span></a></span></h2> <table
         <input id="toolSearch" type="search" placeholder="Search tools… (e.g. Preeti, PAN, Excel)" aria-label="Search tools">
       </div>
       <p class="tools-count" id="toolCount" role="status" aria-live="polite">3 tools</p>
+      <div class="ad-slot" data-ad-slot aria-label="Advertisement"></div>
       <div class="tools-grid" id="toolGrid">
         <article class="tool-card" data-search="vba add-ins pack excel addin add-ins download zip wst macro tools sky date converter bs ad bikram sambat nepali date kutools mlookup lookup google translator ird details legacy unicode sajan nepali functions modelling finance accounting">
           <div class="tool-top"><span class="tool-ico" aria-hidden="true">VBA</span><span class="tool-cat">Excel &amp; Add-ins</span></div>
@@ -7224,9 +7230,29 @@ from other than investment made in foreign country</span></a></span></h2> <table
       window.scrollTo({top: y, behavior: "smooth"});
     }
   }
+  /* AdSense ONLY on blogs/post/tools/tool routes */
+  var adsLoaded = false;
+  function updateAds(name){
+    var allowed = (name === "blogs" || name === "post" || name === "tools" || name === "tool");
+    if (allowed){
+      if (window.adsbygoogle) window.adsbygoogle.pauseAdRequests = 0;
+      if (!adsLoaded){
+        adsLoaded = true;
+        var sc = document.createElement("script");
+        sc.async = true;
+        sc.src = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2641777796802389";
+        sc.crossOrigin = "anonymous";
+        document.head.appendChild(sc);
+      }
+    } else {
+      if (window.adsbygoogle) window.adsbygoogle.pauseAdRequests = 1;
+      document.querySelectorAll(".google-auto-placed, ins.adsbygoogle").forEach(function(el){ el.remove(); });
+    }
+  }
   function showView(name, hash){
     if (!views[name]) name = "home";
     currentView = name;
+    updateAds(name);
     if (name !== "post" && name !== "tool"){
       setShareMeta(VIEW_META[name] || VIEW_META.home);
     }
